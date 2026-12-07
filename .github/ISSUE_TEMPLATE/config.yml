@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/SmartX-Finance/.github/blob/main/SECURITY.md
+    about: Never in a public issue. Use the Report a vulnerability button on the repository's Security tab, or email hello@smartx.finance.
+  - name: Questions and help
+    url: https://github.com/SmartX-Finance/.github/blob/main/SUPPORT.md
+    about: How to get help using SmartX.

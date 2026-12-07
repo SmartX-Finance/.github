@@ -1,0 +1,61 @@
+name: Bug report
+description: Something on the website or in a skill does not work as it should.
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report this.
+
+        **Not for security problems.** If this could let someone move funds, read data that is not theirs, or make a person sign something different from what they were shown, stop here and report it privately instead: see the [security policy](https://github.com/SmartX-Finance/.github/blob/main/SECURITY.md).
+
+        **Never paste** a private key, a seed phrase, a password or an API token. A transaction id is public on chain and is fine to share.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What did you see? Paste any error message as text, not as a picture.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: What should have happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      placeholder: |
+        1. Go to ...
+        2. Ask or run ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page, or the skill and the exact command you ran.
+  - type: input
+    id: txid
+    attributes:
+      label: Transaction id (optional)
+      description: Only if a transaction was involved.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Your setup (optional)
+      description: For the website, your browser and wallet. For a skill, your Bun version and operating system.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send it
+      options:
+        - label: This is not a security problem. Those go through the private route above.
+          required: true
+        - label: There is no private key, seed phrase, password or token anywhere in this report.
+          required: true
