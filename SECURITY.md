@@ -17,6 +17,10 @@ Use either of these private routes:
    **Report a vulnerability**. Only the maintainers can see what you send.
 2. **Email** [hello@smartx.finance](mailto:hello@smartx.finance), with "Security" in the subject.
 
+For the app at app.smartx.finance, whose repository is private, use the email, or **Report a
+vulnerability** on the Security tab of the organisation's
+[`.github` repository](https://github.com/SmartX-Finance/.github/security).
+
 If you are not sure whether something is a security problem, report it privately anyway.
 
 A good report says:
