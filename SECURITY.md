@@ -83,3 +83,6 @@ gladly name you when the fix is published.
 
 Only what is live: the website, the app, and the `main` branch of the skills library. Older
 commits are not patched separately.
+
+The read-only archive, smartx-skills-archive, is not maintained and is not patched; its known issues
+are listed in its README.
