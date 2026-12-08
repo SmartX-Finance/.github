@@ -1,6 +1,6 @@
 # SmartX Finance
 
-**An AI assistant for your crypto wallet that never holds your keys.**
+**A non-custodial agentic finance platform on Bitcoin. An AI assistant for your crypto wallet that never holds your keys.**
 
 Ask in plain words where your crypto can earn. SmartX reads your own wallet, compares the options,
 explains them, and prepares the transaction. You approve it in your own wallet.
