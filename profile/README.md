@@ -37,7 +37,7 @@ the 8 kept.
 
 ## Backed by
 
-The Artizen community in 2026, through the LAB Open Source Builders Fund of
+Raised by the community on Artizen, through the LAB Open Source Builders Fund of
 [Let Africa Build](https://letafricabuild.com).
 
 ## Contact
