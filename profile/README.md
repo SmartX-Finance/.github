@@ -1,12 +1,13 @@
 # SmartX Finance
 
-**An AI assistant for your crypto wallet that never holds your keys.**
+**An AI assistant for your Bitcoin assets that never holds your keys.**
 
-Ask in plain words where your crypto can earn. SmartX reads your own wallet, compares the options,
-explains them, and prepares the transaction. You approve it in your own wallet.
+Ask in plain words where your Bitcoin assets can earn. SmartX reads your own wallet, compares the
+options, explains them, and prepares the transaction. You approve it in your own wallet.
 
-SmartX is live on Stacks, Bitcoin's DeFi layer. DeFi means lending, trading and earning apps that
-run on a blockchain instead of at a bank; Stacks is the network that brings them to Bitcoin.
+SmartX is built for Bitcoin DeFi. DeFi means lending, trading and earning apps that run on a
+blockchain instead of at a bank. SmartX runs today on Stacks, one of Bitcoin's layers (networks built
+on top of Bitcoin), with more of Bitcoin's layers to follow.
 
 ## Your wallet, never ours
 
@@ -27,7 +28,10 @@ run on a blockchain instead of at a bank; Stacks is the network that brings them
 | Repository | What it is |
 |---|---|
 | [SmartX](https://github.com/SmartX-Finance/SmartX) | The source of the website at smartx.finance |
-| [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite) | The open source skills library (MIT): 15 skills that read live on-chain data and check each decision against explicit safety gates. SmartX runs on it, and anyone can read and run it. |
+| [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite) | The open source skills library for Bitcoin DeFi (MIT): the 9 skills SmartX maintains. They read live on-chain data and check each decision against explicit safety gates. SmartX runs on it, and anyone can read and run it. |
+| [smartx-skills-archive](https://github.com/SmartX-Finance/smartx-skills-archive) | Six more SmartX skills, kept for the record (MIT). Read only and not maintained, with known issues, so do not use them with real funds. |
+
+SmartX has built 15 skills in all: 9 in the library and 6 in the archive.
 
 ## Backed by
 
