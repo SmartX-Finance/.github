@@ -28,10 +28,12 @@ on top of Bitcoin), with more of Bitcoin's layers to follow.
 | Repository | What it is |
 |---|---|
 | [SmartX](https://github.com/SmartX-Finance/SmartX) | The source of the website at smartx.finance |
-| [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite) | The open source skills library for Bitcoin DeFi (MIT): the 9 skills SmartX maintains. They read live on-chain data and check each decision against explicit safety gates. SmartX runs on it, and anyone can read and run it. |
-| [smartx-skills-archive](https://github.com/SmartX-Finance/smartx-skills-archive) | Six more SmartX skills, kept for the record (MIT). Read only and not maintained, with known issues, so do not use them with real funds. |
+| [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite) | The open source skills library for Bitcoin DeFi (MIT): the 8 skills SmartX runs and maintains. They read live on-chain data and check each decision against explicit safety gates, and anyone can read and run them. |
+| [smartx-skills-archive](https://github.com/SmartX-Finance/smartx-skills-archive) | The 7 skills that left the library on 8 December, and 2 set aside before that, kept for the record (MIT). Read only and not maintained, with known issues, so do not use them with real funds. |
 
-SmartX has built 15 skills in all: 9 in the library and 6 in the archive.
+The library held 15 SmartX skills until 8 December: 8 are kept there and 7 moved to the archive. Five of
+the 15 were merged into the [AIBTC skill registry](https://github.com/aibtcdev/skills), 3 of them among
+the 8 kept.
 
 ## Backed by
 
