@@ -11,7 +11,7 @@ on top of Bitcoin), with more of Bitcoin's layers to follow.
 
 ## Your wallet, never ours
 
-- SmartX never holds your keys or your funds, and it cannot sign for you.
+- SmartX and the skills in its library never hold your keys or your funds, and never sign anything.
 - Every transaction is prepared for you to read, and you sign it yourself, in your own wallet.
 - On Stacks, the limits you see before you sign (at most this much can leave, at least this much
   comes back) are enforced by the chain itself.
@@ -28,7 +28,7 @@ on top of Bitcoin), with more of Bitcoin's layers to follow.
 | Repository | What it is |
 |---|---|
 | [SmartX](https://github.com/SmartX-Finance/SmartX) | The source of the website at smartx.finance |
-| [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite) | The open source skills library for Bitcoin DeFi (MIT): the 8 skills SmartX runs and maintains. They read live on-chain data and check each decision against explicit safety gates, and anyone can read and run them. |
+| [smartx-agentic-suite](https://github.com/SmartX-Finance/smartx-agentic-suite) | The open source skills library for Bitcoin DeFi (MIT): the 8 skills SmartX runs and maintains. They read live on-chain data and check each decision against explicit safety gates. None of them signs: a move comes back as an unsigned plan that you check and sign in your own wallet. Anyone can read and run them. |
 | [smartx-skills-archive](https://github.com/SmartX-Finance/smartx-skills-archive) | The 7 skills that left the library on 8 December, and 2 set aside before that, kept for the record (MIT). Read only and not maintained, with known issues, so do not use them with real funds. |
 
 The library held 15 SmartX skills until 8 December: 8 are kept there and 7 moved to the archive. Five of
